@@ -1,0 +1,7 @@
+# needed only to run petrol_rnn_lstm.ipynb (not for the Streamlit app)
+tensorflow>=2.16
+pandas>=2.0
+numpy>=1.24
+matplotlib
+scikit-learn
+jupyter
