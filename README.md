@@ -2,7 +2,7 @@
 
 Predicting weekly petrol prices (USD) with two recurrent neural networks, a **SimpleRNN** and an **LSTM**, built in Keras. The results are shown in a Streamlit app.
 
-**Live app:** _add your Streamlit link here after deploying_
+**Live app:** https://petrol-price-prediction-rnn-lstm-9rfkghnzbnkmbhrgxuwkal.streamlit.app/
 
 ## What it does
 
@@ -20,7 +20,7 @@ petrol-price-forecasting/
 ├── petrol_rnn_lstm_simple.ipynb    notebook: data, models, training, results
 ├── requirements.txt                packages for the Streamlit app (kept small on purpose)
 ├── requirements-notebook.txt       packages for running the notebook (TensorFlow etc.)
-├── data/
+├── dataset/
 │   ├── train_data.csv              weekly prices (Date, Petrol (USD))
 │   └── test_data.csv               dates to predict (Date, Prediction)
 ├── results/                        saved by the notebook, read by the app
@@ -76,4 +76,4 @@ Streamlit Cloud installs the packages from `requirements.txt`. TensorFlow is lef
 
 ## Author
 
-Your Name · [GitHub](https://github.com/your-username)
+Your Name · Piyush Tak
