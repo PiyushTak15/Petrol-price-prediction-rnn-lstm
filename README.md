@@ -2,7 +2,7 @@
 
 Predicting weekly petrol prices (USD) with two recurrent neural networks, a **SimpleRNN** and an **LSTM**, built in Keras. The results are shown in a Streamlit app.
 
-**Live app:** https://petrol-price-prediction-rnn-lstm-9rfkghnzbnkmbhrgxuwkal.streamlit.app/
+**Live app:** https://petrol-price-prediction-rnn-lstm-7.streamlit.app/
 
 ## What it does
 
